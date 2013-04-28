@@ -1,6 +1,11 @@
 1. 远程登录windows  <br/>
 rdesktop -u username -d spreadtrum -p **** -g 1280*900 10.0.0.26
 
+2. ubuntu丢失标题栏
+compiz-decorator
+
+3. 输入法
+fcitx
 === aaa ===
 {{{
 sfasdfaf
