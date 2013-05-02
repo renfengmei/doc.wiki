@@ -1,6 +1,6 @@
 nodejs 服务器
 
-chardet 字符集转换
+chardet 字符集转换  https://github.com/aadsm/jschardet
 
 iconv-lite 字符集转换
 
