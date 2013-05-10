@@ -1,11 +1,11 @@
-nodejs 服务器
+|nodejs | 服务器 |
 
-chardet 字符集转换  https://github.com/aadsm/jschardet
+|chardet| 字符集转换|  https://github.com/aadsm/jschardet |
 
-iconv-lite 字符集转换
+|iconv-lite |字符集转换|
 
-id3 --mp3解码库
+|id3| --mp3解码库|
 
 
 mobile webapp
-|| GMU || baidu  || http://gmu.baidu.com/ || Zepto是一个轻量级的针对现代浏览器的JS库，兼容jQuery用法||
+| GMU | baidu  | http://gmu.baidu.com/ | Zepto是一个轻量级的针对现代浏览器的JS库，兼容jQuery用法|
