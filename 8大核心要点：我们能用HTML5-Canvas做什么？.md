@@ -1,0 +1,1 @@
+http://www.csdn.net/article/2013-05-24/2815426-8-points-of-html5-canvas
