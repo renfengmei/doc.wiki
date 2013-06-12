@@ -9,3 +9,15 @@
 
 mobile webapp
 | GMU | baidu  | http://gmu.baidu.com/ | Zepto是一个轻量级的针对现代浏览器的JS库，兼容jQuery用法|
+
+
+svg-edit
+编辑svg地址： http://svg-edit.googlecode.com/svn/branches/2.4/editor/svg-editor.html
+
+dhtmlxGantt
+jsGantt
+JQuery Gantt Chart
+JointJS
+ER图/组织架构图/
+
+http://www.open-lib.com/Type/164-4.jsp
