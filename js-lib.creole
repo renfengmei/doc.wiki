@@ -25,3 +25,5 @@ http://www.open-lib.com/Type/164-4.jsp
 
 在线uml编辑，  速度很快。
 http://app.genmymodel.com/welcome
+
+raphaeljs  很不错的绘图js库
