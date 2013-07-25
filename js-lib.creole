@@ -27,3 +27,5 @@ http://www.open-lib.com/Type/164-4.jsp
 http://app.genmymodel.com/welcome
 
 raphaeljs  很不错的绘图js库
+
+yED http://www.yworks.com/en/index.html  非常不错的绘图软件,支持各种平台,还支持HTML5,可在线编辑,提供js绘图库
